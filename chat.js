@@ -9,7 +9,7 @@ exports.handler = async (event) => {
       return { statusCode: 400, headers: { "Content-Type": "application/json" }, body: JSON.stringify({ error: "Please send a message under 4000 characters." }) };
     }
     const key = process.env.OPENAI_API_KEY;
-    if (sk-...VeEA) {
+    if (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) {
       return { statusCode: 500, headers: { "Content-Type": "application/json" }, body: JSON.stringify({ error: "OPENAI_API_KEY is not configured in Netlify environment variables." }) };
     }
     const safeHistory = Array.isArray(history) ? history.slice(-8).filter(x =>
