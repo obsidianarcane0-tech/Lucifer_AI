@@ -19,8 +19,11 @@ exports.handler = async (event) => {
       { role: "system", content: "You are LUCIFER, a helpful, friendly personal AI assistant. Reply in the same language as the user, especially Hindi or English. Be clear and concise. Never claim you performed phone actions unless the app actually did them." },
       ...safeHistory,
       { role: "user", content: message.trim() }
-    ];
-    const upstream = await fetch("https://api.openai.com/v1/responses", {
+    ];if (message.toLowerCase().includes ('whatsapp')) {
+
+More
+
+window.location.href = 'intent://send/#Intent;scheme=smsto;package=com .whatsapp;end'; }
       method: "POST",
       headers: { "Authorization": `Bearer ${key}`, "Content-Type": "application/json" },
       body: JSON.stringify({ model: "gpt-4.1-mini", input, max_output_tokens: 500 })
