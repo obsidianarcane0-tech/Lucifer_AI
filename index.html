@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080b16">
+<title>LUCIFER AI</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header>
+    <div class="brand-mark">L</div>
+    <div><h1>LUCIFER</h1><p>PERSONAL AI ASSISTANT</p></div>
+    <span class="status"><i></i> READY</span>
+  </header>
+
+  <section class="core">
+    <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+    <button id="mic" class="core-button" aria-label="Start voice input">
+      <span class="core-ring"></span><span class="core-symbol">L</span>
+    </button>
+    <div class="listening" id="listening">TAP TO SPEAK</div>
+  </section>
+
+  <section class="conversation" aria-live="polite">
+    <div class="message assistant"><b>LUCIFER</b><p id="reply">Systems online. Hello! Main Lucifer hoon. Mujhse Hindi ya English mein baat kijiye.</p></div>
+    <div class="message user" id="user-message" hidden><b>YOU</b><p id="heard"></p></div>
+  </section>
+
+  <form id="chat-form" class="composer">
+    <input id="text-input" autocomplete="off" placeholder="Type a command..." aria-label="Type a command">
+    <button type="submit">SEND</button>
+  </form>
+
+  <section class="quick">
+    <button data-command="What time is it?">TIME</button>
+    <button data-command="Open YouTube">YOUTUBE</button>
+    <button data-command="Open Google">GOOGLE</button>
+    <button data-command="Help">HELP</button>
+  </section>
+  <footer>VOICE FEATURES WORK BEST IN CHROME · INTERNET REQUIRED FOR WEB LINKS</footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

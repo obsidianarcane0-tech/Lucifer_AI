@@ -1,0 +1,9 @@
+{
+  "name": "LUCIFER AI",
+  "short_name": "LUCIFER",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080b16",
+  "theme_color": "#080b16",
+  "description": "Personal voice assistant"
+}
